@@ -1,0 +1,63 @@
+h1 {
+  text-align: center;
+}
+
+.stop-watch {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.stop-watch__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.stop-watch__header-time {
+  font-size: 2rem;
+}
+
+.stop-watch__body {
+  display: flex;
+}
+
+.stop-watch__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  max-width: 200px;
+}
+
+.stop-watch__buttons button {
+  height: 40px;
+  font-size: 1rem;
+  cursor: pointer;
+  background-color: #fff;
+  border: 1px solid #777;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+  &:hover {
+    background-color: #f0f0f0;
+  }
+}
+
+.stop-watch__lap-list {
+  display: flex;
+  flex: 1;
+  flex-shrink: 0;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.stop-watch__lap-item {
+  display: flex;
+}
+
+.stop-watch__lap-item--is-slow {
+  color: red;
+}
+
+.stop-watch__lap-item--is-fast {
+  color: green;
+}

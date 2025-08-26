@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "live-server": "^1.2.2"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.2.2"
+  },
+  "name": "stop-watch",
+  "scripts": {
+    "check": "biome check --write",
+    "dev": "live-server ./src --port=3000 --open=index.html"
+  },
+  "version": "0.0.1"
+}

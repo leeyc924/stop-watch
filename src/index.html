@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>stop-watch</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <h1>stop-watch</h1>
+    <div class="stop-watch">
+      <div class="stop-watch__header">
+        <span class="stop-watch__header-time">00:00:00</span>
+      </div>
+      <div class="stop-watch__body">
+        <div class="stop-watch__buttons">
+          <button class="stop-watch__button">start</button>
+          <button class="stop-watch__button">stop</button>
+          <button class="stop-watch__button">reset</button>
+          <button class="stop-watch__button">lap</button>
+          <button class="stop-watch__button">clear</button>
+        </div>
+        <div class="stop-watch__laps">
+          <ul class="stop-watch__lap-list">
+            <h2>laps</h2>
+            <li class="stop-watch__lap-item stop-watch__lap-item--is-slow">
+              <span class="stop-watch__lap-item-time">00:00:00</span>
+            </li>
+            <li class="stop-watch__lap-item stop-watch__lap-item--is-fast">
+              <span class="stop-watch__lap-item-time">00:00:00</span>
+            </li>
+            <li class="stop-watch__lap-item">
+              <span class="stop-watch__lap-item-time">00:00:00</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
