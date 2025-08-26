@@ -10,29 +10,19 @@
     <h1>stop-watch</h1>
     <div class="stop-watch">
       <div class="stop-watch__header">
-        <span class="stop-watch__header-time">00:00:00</span>
+        <span class="stop-watch__header-time" id="time">00:00:00</span>
       </div>
       <div class="stop-watch__body">
         <div class="stop-watch__buttons">
-          <button class="stop-watch__button">start</button>
-          <button class="stop-watch__button">stop</button>
-          <button class="stop-watch__button">reset</button>
-          <button class="stop-watch__button">lap</button>
-          <button class="stop-watch__button">clear</button>
+          <button class="stop-watch__button" id="start-button">시작</button>
+          <button class="stop-watch__button" id="restart-button">재시작</button>
+          <button class="stop-watch__button" id="stop-button">일시정지</button>
+          <button class="stop-watch__button" id="lap-button">랩</button>
+          <button class="stop-watch__button" id="clear-button">초기화</button>
         </div>
         <div class="stop-watch__laps">
-          <ul class="stop-watch__lap-list">
-            <h2>laps</h2>
-            <li class="stop-watch__lap-item stop-watch__lap-item--is-slow">
-              <span class="stop-watch__lap-item-time">00:00:00</span>
-            </li>
-            <li class="stop-watch__lap-item stop-watch__lap-item--is-fast">
-              <span class="stop-watch__lap-item-time">00:00:00</span>
-            </li>
-            <li class="stop-watch__lap-item">
-              <span class="stop-watch__lap-item-time">00:00:00</span>
-            </li>
-          </ul>
+          <h2>laps</h2>
+          <ul class="stop-watch__lap-list" id="lap-list"></ul>
         </div>
       </div>
     </div>
